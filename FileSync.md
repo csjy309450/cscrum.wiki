@@ -3,7 +3,7 @@ FileSync
 
 > A tool for synchronizing code to remote server.
 >
-> 远程调用python脚本的服务端程序
+> 同步代码到远程服务器
 
 [TOC]
 
